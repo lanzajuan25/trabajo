@@ -1,0 +1,17 @@
+* {
+    box-sizing:border-box;
+}
+
+.a{
+    background-color: rgb(72, 255, 0);
+    border: solid 2px rgb(0, 0, 0);
+    height: 125px;
+
+}
+
+.B{
+    background-color: rgb(51, 127, 179);
+    border: solid 2px rgb(0, 0, 0);
+    height: 125px;
+
+}
